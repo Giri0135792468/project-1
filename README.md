@@ -1,3 +1,27 @@
+# Project 1 — Kubernetes Application Deployment on AWS EKS
+
+## Project Overview
+
+This project demonstrates the deployment and management of a containerized web application on Amazon EKS using Kubernetes.
+
+## What I Implemented
+
+- Containerized the application using Docker
+- Built and pushed the Docker image to Docker Hub
+- Created a Kubernetes namespace
+- Created a Deployment to manage Pods and ReplicaSets
+- Configured application replicas and scaling
+- Exposed the application using a Kubernetes Service
+- Tested application connectivity using a temporary curl client Pod
+- Practiced rolling updates and rollbacks
+- Used `kubectl rollout undo` to recover the application to a previous stable version
+- Managed Kubernetes resources using YAML manifests
+- Maintained the project using Git and GitHub
+
+## Technologies
+
+AWS EKS | Kubernetes | Docker | Docker Hub | Git | GitHub | Linux | kubectl
+
 # Kubernetes Hands-On Project 1 — Basic Web Application
 
 ## 1. Project Objective
