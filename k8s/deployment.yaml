@@ -20,6 +20,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: girijos/k8s-project-1:v1
+          image: girijos/k8s-project-1:v2
           ports:
             - containerPort: 80
